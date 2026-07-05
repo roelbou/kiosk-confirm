@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-mailadres bevestigd</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f5f7fa;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 48px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+    .check {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #22c55e;
+      color: white;
+      font-size: 36px;
+      line-height: 64px;
+      margin: 0 auto 24px;
+    }
+    h1 { font-size: 22px; margin: 0 0 12px; color: #1e293b; }
+    p { color: #64748b; margin: 0; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="check">✓</div>
+    <h1>E-mailadres bevestigd</h1>
+    <p>Je account is geactiveerd. Je kunt dit venster sluiten en inloggen in de app.</p>
+  </div>
+  <script>history.replaceState(null, "", location.pathname);</script>
+</body>
+</html>
